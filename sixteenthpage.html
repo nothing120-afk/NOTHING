@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Message</title>
+    </head>
+    <body>
+        <div class="main">
+        <div class="main-content">
+                <span>teka, iisahin ko na, kapagod andami files</span>
+                <div class="buttons">
+                    <a href="fifteenthpage.html"><button>Previous</button></a>
+                    <a href="seventeenthpage.html"><button>Next</button></a>
+                </div>
+            </div>
+        </div>
+    </body>
+
+    <style> 
+
+        body{
+            height: 100%;
+            margin: 0px;
+        }
+        .main{
+            background-color: rgb(228, 175, 219);
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .main-content{
+            display: grid;
+            grid-template-rows: repeat(1, 1fr);
+            align-self: center;
+            row-gap: 100px;
+            justify-content: center;
+        }
+
+        .buttons{
+            justify-self: center;
+        }
+
+        span{
+            align-self: center;
+            font-family: Arial;
+            font-size: 20px;
+            text-align: center;
+        }
+        button{
+            width: 150px;
+            padding-top: 15px;
+            padding-bottom:15px;
+            border-radius: 5px;
+            border: none;
+            align-self: center;
+            box-shadow: 0px 0px 2px rgb(0,0,0,0.2);
+            justify-self: center;
+        }
+
+        button:hover{
+            background-color: black;
+            color: white;
+        }
+
+        button:active{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</html>
